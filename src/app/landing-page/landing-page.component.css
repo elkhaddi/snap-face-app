@@ -1,0 +1,11 @@
+.landing-container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 18px;
+    cursor: pointer;
+}

@@ -1,0 +1,18 @@
+<div class="landing-container">
+  <h1>Bienvenue sur SnapFace 👋</h1>
+  <p>Partagez vos plus beaux snaps avec le monde entier 🌍</p>
+  <form #emailForm="ngForm" (ngSubmit)="onFormSubmit(emailForm)">
+    <label for="emailId">
+      Inscrivez-vous pour recevoir notre newsLetter !</label
+    >
+    <input
+      type="email"
+      id="emailId"
+      name="userEmail"
+      ngModel
+      [placeholder]="userEmailPlaceHolder"
+    />
+    <button type="submit">Ok</button>
+  </form>
+  <button class="btn" (click)="goToSnaps()">Découvrir l'application</button>
+</div>

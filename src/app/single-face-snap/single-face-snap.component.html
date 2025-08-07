@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>snapFace</title>
+  </head>
+  <body>
+    <div
+      class="face-snaps"
+      *ngIf="faceSnap$ | async as faceSnap"
+      [ngClass]="{ snapped: userHasSnapped }"
+    >
+      <h2>{{ faceSnap.title | uppercase }}</h2>
+      <a routerLink="/facesSnaps">Back</a>
+      @if (faceSnap.location) {
+      <p>La photo est prise à {{ faceSnap.location | titlecase }}</p>
+      }@else {
+      <p>Localisation non spécifiée</p>
+      }
+      <img [src]="faceSnap.imageUrl" [alt]="faceSnap.title" />
+      <p>{{ faceSnap.descreption | lowercase }}</p>
+      <p>
+        le snaps est créé le
+        {{ faceSnap.createdAt | date : "dd MMMM yyyy à HH:mm" }}
+      </p>
+      <p>
+        <button (click)="onSnap(faceSnap)">{{ snapButtonText }}</button>
+        <span [ngStyle]="{ color: 'rgb(0,' + faceSnap.snaps + ',0)' }"
+          >👍 {{ faceSnap.snaps }}</span
+        >
+      </p>
+    </div>
+  </body>
+</html>

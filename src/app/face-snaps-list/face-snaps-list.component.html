@@ -1,0 +1,3 @@
+@for (snap of faceSnaps$ | async; track snap.title) {
+<app-snap-face [faceSnap]="snap" />
+}

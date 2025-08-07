@@ -1,12 +1,15 @@
-import { Component } from '@angular/core';
+import { Component, OnInit} from '@angular/core';
+import { FaceHeaderComponent } from "./face-header/face-header.component";
 import { RouterOutlet } from '@angular/router';
-
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [
+    FaceHeaderComponent,
+    RouterOutlet
+  ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'snap-face';
+
 }

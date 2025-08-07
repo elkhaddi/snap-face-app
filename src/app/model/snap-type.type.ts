@@ -1,0 +1,1 @@
+export type SnapType = 'snpa' | 'unSnap';
